@@ -4,7 +4,7 @@ otf-hermit
 otf-ipaexfont
 git
 kakoune
-niri
+mangowm
 xwayland-satellite
 foot
 editorconfig-core-c
