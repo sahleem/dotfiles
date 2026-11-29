@@ -17,6 +17,7 @@ cp zsh/zprofile      $HOME/.zprofile
 cp zsh/zshrc        $HOME/.zshrc
 cp -r kak/          $CONFIG_DIR/
 #cp -r niri/         $CONFIG_DIR/
+cp -r mango/         $CONFIG_DIR/
 cp -r foot/         $CONFIG_DIR/
 #cp -r fish/         $CONFIG_DIR/
 
